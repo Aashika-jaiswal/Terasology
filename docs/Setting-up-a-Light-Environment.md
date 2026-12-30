@@ -79,7 +79,7 @@ On launching the client for the first time, you will be asked to enter your GitH
 
 ## Making Changes and Committing
 Sadly, the desktop client doesn't support making changes or browsing the repo. You will need to browse the repo and make changes using the operating system's file explorer and appropriate editing tools on your system. To commit, simply select the repository in the tray on the left hand side, select which files to commit, type a commit message and description and press the *Commit* button. You can push committed changes by pressing Control+P (Cmd+P on Mac) or by using the *Publish* button at the top right corner of the screen. You can also use the toolbar item at Repository -> Push.
-![](LightEnvironment/DesktopClient/Commit.png)
+![](LightEnvironment/Commit.png)
 
 ## Opening Pull Requests
 1. Select your repository in the tray at the left.
